@@ -12,3 +12,14 @@ This is where **UConnect** comes in. As a more organized approach to the current
 
 
 This will allow both Project Launchers and Project Seekers an opportunity to find the experience that they have been looking for. 
+
+***
+
+## Table of Contents 
+* [Glossary & Definitions](https://github.com/zwasique/F24-Sapphire/wiki/Glossary-&-Definitions)
+* [How To Add Tags](https://github.com/zwasique/F24-Sapphire/wiki/How-To-Add-Tags)
+* [How To Login](https://github.com/zwasique/F24-Sapphire/wiki/How-To-Login)
+* [How To Make a Post](https://github.com/zwasique/F24-Sapphire/wiki/How-To-Make-a-Post)
+* [How To Make an Account](https://github.com/zwasique/F24-Sapphire/wiki/How-To-Make-an-Account)
+* [How To Search For a Post](https://github.com/zwasique/F24-Sapphire/wiki/How-To-Search-For-a-Post)
+* [References](https://github.com/zwasique/F24-Sapphire/wiki/References)
