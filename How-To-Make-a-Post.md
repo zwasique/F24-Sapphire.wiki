@@ -17,7 +17,7 @@ Next the user should add between one and six tags, these tags will determine how
 The user will also need to determine how many project seekers they would like to include, to do so, increment the counter labeled "Number of people needed".
 ![image](https://github.com/user-attachments/assets/a60a998d-8d0f-4ea0-97ce-ccf92bf8fcd0)
 
-Finally, before launching the post, the user must add a description that summarizes their post. The description should include what the project launcher is expecting from project seekers, however, project launchers are allowed to include as much description as they like.
+Before launching the post, the user must add a description that summarizes their post. The description should include what the project launcher is expecting from project seekers, however, project launchers are allowed to include as much description as they like.
 ![image](https://github.com/user-attachments/assets/5ed47327-6652-4a20-87a0-b437f0935739)
 
 Finally, after clicking the "Launch!" button, the user will be directed to a Project Launched Successfully page, where the user can review their post.
