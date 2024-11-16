@@ -1,4 +1,4 @@
-**Author(s): Jasmine Willis**
+**Author(s):** Jasmine Willis
 
 Messaging is an essential feature for Project Seekers, as this enables them to reach out to Project Launchers on projects that seem interesting or require skills that the Seeker has. 
 
