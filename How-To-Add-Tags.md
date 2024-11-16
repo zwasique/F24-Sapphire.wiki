@@ -45,7 +45,7 @@ Continuing from the previous section, clicking on a User or a Project in the sea
 
 
 
-While logged into UConnect
+
 ## List Of Tags Meanings 
 
 None
