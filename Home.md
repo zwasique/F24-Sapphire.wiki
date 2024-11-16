@@ -1,6 +1,6 @@
 # Welcome to the UConnect wiki!
 
-**Author(s):** Aria Ashby
+**Author(s):** Anna Foust, Aria Ashby, Caelan Larsen, Caiden Petty, Jasmine Willis, Tygerlily Garner, Zara Wasique
 
 
 ***
