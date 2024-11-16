@@ -20,7 +20,7 @@ The user will also need to determine how many project seekers they would like to
 Finally, before launching the post, the user must add a description that summarizes their post. The description should include what the project launcher is expecting from project seekers, however, project launchers are allowed to include as much description as they like.
 ![image](https://github.com/user-attachments/assets/5ed47327-6652-4a20-87a0-b437f0935739)
 
-
+Finally, after clicking the "Launch!" button, the user will be directed to a Project Launched Successfully page, where the user can review their post.
 
 
 
