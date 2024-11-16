@@ -25,29 +25,29 @@ While logged into UConnect, clicking on the 'Launch' tab in the top navigation b
 
 <!-- Image of post creation TBA -->
 
+While logged into UConnect, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the User can then select tags to be searched on. The User must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags. This is the last area where tags are seen as selectable.
 
+<!-- Image of tag selection on search page TBA -->
+
+### Tag Viewing <!-- idk about this subtitle lol -->
+
+While logged into UConnect, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in User's profile information. This includes the Users name, biography, and tags. The tags listed are associated with the User's account, so the User will appear on the search page. The tags shown will be between a minimum of 1(one) tag or up to 6(six) tags.
+
+<!-- Image of tags on a signed in user profile TBA -->
+
+While logged into UConnect, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the User can then select tags to be searched on. After making their selection, they can click the 'Search!' button, and the page will display a combination of Users and Projects related to the tags they selected in the search area. Each User and each Project displayed will have a minimum of 1(one) tag or up to 6(six) tags. 
+
+<!-- Image of tags on a search result display TBA -->
+
+Continuing from the previous section, clicking on a User or a Project in the search results displayed, will change the page to display a more detailed version of the information snippet. This will display the expanded information for Projects, as well for Users in the search page. This information includes the associated tags for the Project or for the User.
+
+<!-- Image of clicked on view of a project AND of a user, lets go crazy -->
+
+
+
+While logged into UConnect
 ## List Of Tags Meanings 
 
 None
 
-Art
-
-Math
-
-Science
-
-History
-
-Chemistry
-
-Biology
-
-Calculus
-
-Programming
-
-Research
-
-Writing
-
-Theater
+undergraduate, graduate, research, laboratory, survey, experiment, academic, personal, interview, accounting, linguistics, ESL, TESL, art history, visual fine art, biochemistry, microbiology, prehealth, marine biology, chemistry, business admin, economics, finance, marketing, engineering, communication, cinema, media studies, mathematics, data science, simulation, compsci, info technology, counseling, writing, criminology, cybersecurity, AI, dental hygiene, ECE, ecology, aerospace, biomedical, mechanical, english, lit and comp, journalism, fine arts, graphic design, painting, drawing, photography, print media, geography, urban planning, health science, history, human services, app development, database, ecommerce, infosys, game studies, game design, leadership, intl studies, big data, analytics, lab science, ROTC, music, vocal, music recording, naval science, nursing, midwifery, postlicensure, prelicensure, earth science, oceanography, philosophy, politics, legal studies, religion, phys ed, coaching, phys therapy, physics, astrophysics, polisci, global politics, psychology, public admin, public health, reading, sociology, audiology, theater, theatre, dance, design tech, performance, womens studies, world languages, world cultures, french, german, japanese, spanish, arabic, programming, ethics, digital art, design, modeling, biology
