@@ -4,6 +4,6 @@
 
 ***
 
-Project launcher- A user creating a project by making a post on UConnect.
+**Project Launcher** - A user creating a project by making a post on UConnect.
 
-Project seeker- A user looking to join a project on the posts board.
+**Project Seeker** - A user looking to join a project on the posts board.
