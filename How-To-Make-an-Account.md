@@ -1,4 +1,4 @@
-**Author(s): Anna Foust**
+**Author(s):** Anna Foust
 ## Creating a UConnect Account
 
 To create an account on UConnect, a page requesting information will be shown.
