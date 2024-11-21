@@ -49,42 +49,88 @@ Continuing from the previous section, clicking on a User or a Project in the sea
 
 ## List Of Tags <!-- Meanings -->
 
-The tags here have been grouped by subject, but 
+The tags here have been grouped by subject.
 
-None - This is the default option, which means that no tag is currently selected.
 
-# Education Level
+### General
 
-Undergraduate - Refers to bachelor’s degree-level projects, and users pursuing a bachelor's degree.
 
-Graduate - Refers to advanced degree-level projects like master’s and doctoral programs, and users pursuing master’s or/and doctoral degrees.
+Graduate - Advanced degree-level projects like master’s and doctoral programs, and users pursuing master’s or/and doctoral degrees.
 
-# Sciences 
+Research - Investigation.
+
+Undergraduate - Bachelor’s degree-level projects, and users pursuing a bachelor's degree.
+
+
+### Sciences 
 
 Biology - Includes biochemistry, microbiology, ecology, and marine biology.
 
 Chemistry - Covers general chemistry and related fields.
 
-Physics - Encompasses astrophysics and physical science.
-
 Earth & Environmental Sciences - Includes earth science, oceanography, and environmental studies.
 
-Health Sciences - Combines nursing, prehealth, midwifery, and public health.
+Phys Ed - Study and practice of physical fitness, sports, and health education. This can be from a medical standpoint. 
 
-Psychology - Study of behavior and mental processes.
+Physics - Encompasses astrophysics and physical science.
 
-Lab Science - Practical, experimental work across sciences.
 
-# Mathematics & Data
+### Mathematics & Data
 
 Mathematics - Includes math in general, as well as Algebra, Pre-Calculus, Calculus, Geometry, and related subjects.
 
-Statistics & Data Science - Includes big data, analytics, and simulation.
+Statistics - Analysis and interpretation of numerical data for decision-making and predictions.
 
-# Technology & Engineering
+Engineering - 
 
-    Engineering - Covers aerospace, biomedical, mechanical, and general engineering.
 
-    Computer Science & IT - Includes programming, info technology, AI, cybersecurity, and app development.
+### Technology
 
-, research, laboratory, survey, experiment, academic,  accounting, linguistics, ESL, TESL, art history, visual fine art, biochemistry, microbiology, prehealth, marine biology, chemistry, business admin, economics, finance, marketing, engineering, communication, cinema, media studies, mathematics, data science, simulation, compsci, info technology, counseling, writing, criminology, cybersecurity, AI, dental hygiene, ECE, ecology, aerospace, biomedical, mechanical, english, lit and comp, journalism, fine arts, graphic design, painting, drawing, photography, print media, geography, urban planning, health science, history, human services, app development, database, ecommerce, infosys, game studies, game design, leadership, intl studies, big data, analytics, lab science, ROTC, music, vocal, music recording, naval science, nursing, midwifery, postlicensure, prelicensure, earth science, oceanography, philosophy, politics, legal studies, religion, phys ed, coaching, phys therapy, physics, astrophysics, polisci, global politics, psychology, public admin, public health, reading, sociology, audiology, theater, theatre, dance, design tech, performance, womens studies, world languages, world cultures, french, german, japanese, spanish, arabic, programming, ethics, digital art, design, modeling, biology
+App Development - Creation and programming of software applications for devices.
+
+Compsci - General computer science umbrella term. This can include subjects covering hardware, software, and theory.
+
+Cybersecurity - Protection of systems, networks, and data from cyber threats. This can include creating secure software as well.
+
+Game Dev - Design and development of video games.
+
+Programming - Writing code for software. This can be any language such as HTML, C++, Python, Java, etc.
+
+
+### Business & Economics
+
+Accounting - Recording and analyzing financial transactions. This can include making budgets as well.
+
+Business Admin - Management for businesses. 
+
+Economics - Study of how people interact with different parts of the economy. Like the production, distribution, and consumption of goods and services.
+
+
+### Humanities & Social Sciences
+
+Education - Teaching.
+
+English - Study of language, literature, and writing. This can be for both creative/fiction and non-fiction/factual.
+
+History - The study of past events and their impact on the present.
+
+Polisci - Political science; study of governance, policies, and political systems.
+
+Psychology - Exploration of human behavior and mental processes.
+
+Sociology - Exploration of human society, social relationships, and institutions.
+
+World Languages - Study of global languages such as French, Spanish, Japanese, and Arabic, etc.
+
+
+### Arts & Media
+
+Cinema - Study and production of films and moving images.
+
+Graphic Design - Digital creation of art.
+
+Photography - Taking photos.
+
+Theater - Performing arts. Including acting, directing, and production.
+
+
