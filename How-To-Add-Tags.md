@@ -49,6 +49,42 @@ Continuing from the previous section, clicking on a User or a Project in the sea
 
 ## List Of Tags <!-- Meanings -->
 
-None
+The tags here have been grouped by subject, but 
 
-undergraduate, graduate, research, laboratory, survey, experiment, academic, personal, interview, accounting, linguistics, ESL, TESL, art history, visual fine art, biochemistry, microbiology, prehealth, marine biology, chemistry, business admin, economics, finance, marketing, engineering, communication, cinema, media studies, mathematics, data science, simulation, compsci, info technology, counseling, writing, criminology, cybersecurity, AI, dental hygiene, ECE, ecology, aerospace, biomedical, mechanical, english, lit and comp, journalism, fine arts, graphic design, painting, drawing, photography, print media, geography, urban planning, health science, history, human services, app development, database, ecommerce, infosys, game studies, game design, leadership, intl studies, big data, analytics, lab science, ROTC, music, vocal, music recording, naval science, nursing, midwifery, postlicensure, prelicensure, earth science, oceanography, philosophy, politics, legal studies, religion, phys ed, coaching, phys therapy, physics, astrophysics, polisci, global politics, psychology, public admin, public health, reading, sociology, audiology, theater, theatre, dance, design tech, performance, womens studies, world languages, world cultures, french, german, japanese, spanish, arabic, programming, ethics, digital art, design, modeling, biology
+None - This is the default option, which means that no tag is currently selected.
+
+# Education Level
+
+Undergraduate - Refers to bachelor’s degree-level projects, and users pursuing a bachelor's degree.
+
+Graduate - Refers to advanced degree-level projects like master’s and doctoral programs, and users pursuing master’s or/and doctoral degrees.
+
+# Sciences 
+
+Biology - Includes biochemistry, microbiology, ecology, and marine biology.
+
+Chemistry - Covers general chemistry and related fields.
+
+Physics - Encompasses astrophysics and physical science.
+
+Earth & Environmental Sciences - Includes earth science, oceanography, and environmental studies.
+
+Health Sciences - Combines nursing, prehealth, midwifery, and public health.
+
+Psychology - Study of behavior and mental processes.
+
+Lab Science - Practical, experimental work across sciences.
+
+# Mathematics & Data
+
+Mathematics - Includes math in general, as well as Algebra, Pre-Calculus, Calculus, Geometry, and related subjects.
+
+Statistics & Data Science - Includes big data, analytics, and simulation.
+
+# Technology & Engineering
+
+    Engineering - Covers aerospace, biomedical, mechanical, and general engineering.
+
+    Computer Science & IT - Includes programming, info technology, AI, cybersecurity, and app development.
+
+, research, laboratory, survey, experiment, academic,  accounting, linguistics, ESL, TESL, art history, visual fine art, biochemistry, microbiology, prehealth, marine biology, chemistry, business admin, economics, finance, marketing, engineering, communication, cinema, media studies, mathematics, data science, simulation, compsci, info technology, counseling, writing, criminology, cybersecurity, AI, dental hygiene, ECE, ecology, aerospace, biomedical, mechanical, english, lit and comp, journalism, fine arts, graphic design, painting, drawing, photography, print media, geography, urban planning, health science, history, human services, app development, database, ecommerce, infosys, game studies, game design, leadership, intl studies, big data, analytics, lab science, ROTC, music, vocal, music recording, naval science, nursing, midwifery, postlicensure, prelicensure, earth science, oceanography, philosophy, politics, legal studies, religion, phys ed, coaching, phys therapy, physics, astrophysics, polisci, global politics, psychology, public admin, public health, reading, sociology, audiology, theater, theatre, dance, design tech, performance, womens studies, world languages, world cultures, french, german, japanese, spanish, arabic, programming, ethics, digital art, design, modeling, biology
