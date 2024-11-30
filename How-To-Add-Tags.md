@@ -81,7 +81,7 @@ Mathematics - Includes math in general, as well as Algebra, Pre-Calculus, Calcul
 
 Statistics - Analysis and interpretation of numerical data for decision-making and predictions.
 
-Engineering - 
+Engineering - The use of science, math, and the design process to solve problems. General engineering umbrella term (includes aerospace, civil, environmental, computer, electrical, mechanical, etc)
 
 
 ### Technology
@@ -103,7 +103,7 @@ Accounting - Recording and analyzing financial transactions. This can include ma
 
 Business Admin - Management for businesses. 
 
-Economics - Study of how people interact with different parts of the economy. Like the production, distribution, and consumption of goods and services.
+Economics - Study of how people interact with different parts of the economy; the production, distribution, and consumption of goods and services.
 
 
 ### Humanities & Social Sciences
@@ -120,7 +120,7 @@ Psychology - Exploration of human behavior and mental processes.
 
 Sociology - Exploration of human society, social relationships, and institutions.
 
-World Languages - Study of global languages such as French, Spanish, Japanese, and Arabic, etc.
+World Languages - Study of global languages such as French, Spanish, Japanese, Arabic, etc.
 
 
 ### Arts & Media
