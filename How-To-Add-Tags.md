@@ -81,7 +81,7 @@ Mathematics - Includes math in general, as well as Algebra, Pre-Calculus, Calcul
 
 Statistics - Analysis and interpretation of numerical data for decision-making and predictions.
 
-Engineering - The use of science, math, and the design process to solve problems. General engineering umbrella term (includes aerospace, civil, environmental, computer, electrical, mechanical, etc)
+Engineering - The use of science, math, and the design process to solve problems. General engineering umbrella term (includes aerospace, civil, environmental, computer, electrical, mechanical, etc.)
 
 
 ### Technology
