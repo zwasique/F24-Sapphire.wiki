@@ -13,7 +13,7 @@ Tags are used for searching, a core feature of _UConnect_. Any tag a Project See
 
 ### Tag Selection
 
-Tags are found in a few different locations, the first time tags are seen will be during account creation. The tag(s) chosen during account creation will appear on the User profile so that it can be searched. This choice is not permanent, and can later be changed after finishing account creation.
+Tags are found in a few different locations, the first time tags are seen will be during account creation. The tag(s) chosen during account creation will appear on the user profile so that it can be searched. This choice is not permanent, and can later be changed after finishing account creation.
 
 <!-- Image of account creation TBA -->
 
