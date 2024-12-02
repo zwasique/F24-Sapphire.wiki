@@ -17,30 +17,30 @@ Tags are found in a few different locations, the first time tags are seen will b
 
 <!-- Image of account creation TBA -->
 
-While logged into _UConnect_, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in User's profile information. Scrolling down will show the option to edit User profile information. Editable content includes the biography that appears on a User's profile, but also includes tags connected to the User. Here, the User can remove, add, and select tags that better fit them, they must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags that fit their skills or major.
+While logged into _UConnect_, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in user's profile information. Scrolling down will show the option to edit user profile information. Editable content includes the biography that appears on a user's profile, but also includes tags connected to the user. Here, the user can remove, add, and select tags that better fit them, they must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags that fit their skills or major.
 
 ![The account creation screen, with options for first name, last name, bio, and user tags. User tags is highlighted with a red rectangle.](https://github.com/user-attachments/assets/cf04a9ac-3cc9-4dcf-8d41-bacce42e53c1)
 
-While logged into _UConnect_, clicking on the 'Launch' tab in the top navigation bar then displays the Project creation page. The page has editable fields of information, such as Project title name, Project Description, Project needed User count and Project tags. In the Project tags sections, Users who want to publish a Project that other Users can search for must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags if they relate to the Project.
+While logged into _UConnect_, clicking on the 'Launch' tab in the top navigation bar then displays the Project Creation page. The page has editable fields of information, such as project title name, project description, project needed Seeker count and project tags. In the project tags sections, Project Launchers who want to publish a project that other users can search for must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags if they relate to the project.
 
 ![The post information page. "Select Tags" is highlighted with a red rectangle.](https://github.com/user-attachments/assets/0b86f403-3c9e-40de-adda-887f258e51ff)
 
 
-While logged into _UConnect_, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the User can then select tags to be searched on. The User must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags. This is the last area where tags are seen as selectable.
+While logged into _UConnect_, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the user can then select tags to be searched on. The user must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags. This is the last area where tags are seen as selectable.
 
 ![The search bar saying "Select Search Tags" and allowing for up to 6 tags to be included](https://github.com/user-attachments/assets/a8daa627-1456-4a5c-b34f-91a483c5dfd3)
 
 ### Tag Viewing <!-- idk about this subtitle lol -->
 
-While logged into _UConnect_, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in User's profile information. This includes the Users name, biography, and tags. The tags listed are associated with the User's account, so the User will appear on the search page. The tags shown will be between a minimum of 1(one) tag or up to 6(six) tags.
+While logged into _UConnect_, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in user's profile information. This includes the users name, biography, and tags. The tags listed are associated with the user's account, so the user will appear on the search page. The tags shown will be between a minimum of 1(one) tag or up to 6(six) tags.
 
 <!-- Image of tags on a signed in user profile TBA -->
 
-While logged into _UConnect_, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the User can then select tags to be searched on. After making their selection, they can click the 'Search!' button, and the page will display a combination of Users and Projects related to the tags they selected in the search area. Each User and each Project displayed will have a minimum of 1(one) tag or up to 6(six) tags. 
+While logged into _UConnect_, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the user can then select tags to be searched on. After making their selection, they can click the 'Search!' button, and the page will display a combination of users and projects related to the tags they selected in the search area. Each user and each project displayed will have a minimum of 1(one) tag or up to 6(six) tags. 
 
 <!-- Image of tags on a search result display TBA -->
 
-Continuing from the previous section, clicking on a User or a Project in the search results displayed, will change the page to display a more detailed version of the information snippet. This will display the expanded information for Projects, as well for Users in the search page. This information includes the associated tags for the Project or for the User.
+Continuing from the previous section, clicking on a user or a project in the search results displayed, will change the page to display a more detailed version of the information snippet. This will display the expanded information for projects, as well for users in the search page. This information includes the associated tags for the project or for the user.
 
 <!-- Image of clicked on view of a project AND of a user -->
 
