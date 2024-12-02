@@ -18,7 +18,7 @@ Next the user should add between one and six tags, these tags will determine how
 ![The same post information page as before. The tags box clicked so that all tags are shown and are highlighted with a red rectangle. The tags are None, Art, Math, Science, History, Chemistry, Biology, Calculus, Programming, Research, Writing, and Theater.](https://github.com/user-attachments/assets/4afe5a38-15cf-4fef-ad05-36a96c0f2c10)
 
 ## Number of Seekers
-The user will also need to determine how many project seekers they would like to include, to do so, increment the counter labeled "Number of people needed".
+The user will also need to determine how many project seekers they would like to include. To do so, increment the counter labeled "Number of people needed".
 ![The same post information page as before. This time the "Number of People needed" is highlighted with a red square.](https://github.com/user-attachments/assets/a60a998d-8d0f-4ea0-97ce-ccf92bf8fcd0)
 
 ## Description
@@ -26,7 +26,7 @@ Before launching the post, the user must add a description that summarizes their
 ![The same post information page as before. This time the "Description" is highlighted with a red rectangle.](https://github.com/user-attachments/assets/5ed47327-6652-4a20-87a0-b437f0935739)
 
 ## Launch!
-Finally, after clicking the "Launch!" button, the user will be directed to a Project Launched Successfully page, where the user can review their post.
+Finally, after clicking the "Launch!" button, the user will be directed to a "Project Launched Successfully" page, where the user can preview their post.
 
 
 
