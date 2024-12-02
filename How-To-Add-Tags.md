@@ -57,7 +57,7 @@ The tags here have been grouped by subject.
 
 Graduate - Advanced degree-level projects like master’s and doctoral programs, and users pursuing master’s or/and doctoral degrees.
 
-Research - Investigation.
+Research - Research and investigation. 
 
 Undergraduate - Bachelor’s degree-level projects, and users pursuing a bachelor's degree.
 
@@ -72,7 +72,7 @@ Earth & Environmental Sciences - Includes earth science, oceanography, and envir
 
 Phys Ed - Study and practice of physical fitness, sports, and health education. This can be from a medical standpoint. 
 
-Physics - Encompasses astrophysics and physical science.
+Physics - Encompasses astrophysics and physical sciences.
 
 
 ### Mathematics & Data
@@ -81,7 +81,7 @@ Mathematics - Includes math in general, as well as Algebra, Pre-Calculus, Calcul
 
 Statistics - Analysis and interpretation of numerical data for decision-making and predictions.
 
-Engineering - The use of science, math, and the design process to solve problems. General engineering umbrella term (includes aerospace, civil, environmental, computer, electrical, mechanical, etc.)
+Engineering - The use of science, math, and the design process to solve problems. Engineering is an umbrella term that includes aerospace, civil, environmental, computer, electrical, mechanical, etc..
 
 
 ### Technology
@@ -108,11 +108,11 @@ Economics - Study of how people interact with different parts of the economy; th
 
 ### Humanities & Social Sciences
 
-Education - Teaching.
+Education - Any subject concerning teaching or education, this can be literal or more research/development based.
 
 English - Study of language, literature, and writing. This can be for both creative/fiction and non-fiction/factual.
 
-History - The study of past events and their impact on the present.
+History - The study of past events and their impact on the present. This can include subjects like archaeology or anthropology.
 
 Polisci - Political science; study of governance, policies, and political systems.
 
@@ -125,11 +125,11 @@ World Languages - Study of global languages such as French, Spanish, Japanese, A
 
 ### Arts & Media
 
-Cinema - Study and production of films and moving images.
+Cinema - Study and production of films.
 
 Graphic Design - Digital creation of art.
 
-Photography - Taking photos.
+Photography - Taking photos and videos.
 
 Theater - Performing arts. Including acting, directing, and production.
 
