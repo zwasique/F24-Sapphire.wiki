@@ -5,9 +5,9 @@
 
 ## What Tags Are
 
-Tags are a way to categorize both Users and Projects. All Users are responsible for choosing tags that represent themselves. All Project Launchers are responsible for choosing tags that represent the projects they create. Anyone who creates an account on UConnect is considered a "User" of the site.
+Tags are used to categorize both users and project posts. Users are responsible for editing their profiles to add tags that represent their skills. Project Launchers are responsible for choosing tags that represent the skills they need from Seekers who are interested in joining their project.
 
-Tags are used for searching, a core feature of UConnect. The tags a User selects for their profile will have their profile show up in search results under that tag. The tags a User selects for their Project will have their Project show up in search results under that tag as well. This is because tags on UConnect are shared between Users and Projects. This is done to help Users as the tag's meaning remains the same whenever or wherever tags are used, instead of having separate lists for Users and Projects.
+Tags are used for searching, a core feature of UConnect. Any tag a Project Seeker selects for their profile will allow their profile to show up in search results for that tag. Any tag a Project Launcher selects for their post will allow their project post to show up in search results for that tag as well. Instead of having separate lists for users and posts, tags available for posts are the same tags available for student profiles; this is done for clarity, as tags meanings remain the same wherever tags are used.
 
 ## Where Are Tags Found 
 
