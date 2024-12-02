@@ -2,7 +2,7 @@
 ***
 
 ## Making a post
-Making a post is a key aspect in being a project launcher, there are four specific parts to launching a post. These are so that project seekers understand the criteria of the post they are looking at.
+Making a post is a key aspect in being a project launcher, there are four specific parts to launching a post. These parts are so project seekers understand the criteria of the post they are looking at.
 
 This is what the launch a post screen looks like, to get here, click the launch tab from the navigation bar.
 ![The post information page. There are options to set the title, tags, number of people needed, and description for the post. Below this there is an option to post/launch the post.](https://github.com/user-attachments/assets/5d67bcb6-9a20-4a3e-bd49-7b23e688e46b)
