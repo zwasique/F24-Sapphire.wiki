@@ -4,7 +4,8 @@
 
 A user is taken to the Login page upon initially accessing _UConnect_.
 
-<img width="1195" alt="image" src="https://github.com/user-attachments/assets/27ef8e80-d0d2-484b-9842-20244022e274">
+![Text saying "Here is where you log in!" and a box for an email and password ](https://github.com/user-attachments/assets/8d477e42-3589-43b3-806e-c3f44bdfb320)
+
 
 A box at the top of the page, labelled "Log In:", contains two fields: "Email:" and "Password:".
 
