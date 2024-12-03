@@ -20,4 +20,6 @@ All users are required to have and be logged into an account to use _UConnect_.
 
 ## Editing an Account 
 
-On the MyAccount page, there is a section for editing an account. It includes the users' first and last name, the user bio, and the user tags.
+On the My Account page, there is a section for editing an account. It includes the user's first and last name, the user bio, and the user tags.
+![A screenshot of the account page with the above given characteristics](https://github.com/user-attachments/assets/091281a7-e9a8-4c73-a641-de1431d439c7)
+
