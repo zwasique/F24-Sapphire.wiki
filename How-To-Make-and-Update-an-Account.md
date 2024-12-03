@@ -1,4 +1,4 @@
-**Author(s):** Anna Foust
+**Author(s):** Anna Foust, Tygerlily Garner
 ## Creating a UConnect Account
 
 To create an account on _UConnect_, a page requesting information will be shown.
@@ -17,3 +17,7 @@ Required information includes a first and last name, an email, a password, and b
 The email must be in the format [username]@school.edu; other formats will not be accepted. Passwords are unrestricted.
 
 All users are required to have and be logged into an account to use _UConnect_.
+
+## Editing an Account 
+
+On the MyAccount page, there is a section for editing an account. It includes the users' first and last name, the user bio, and the user tags.
