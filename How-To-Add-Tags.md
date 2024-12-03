@@ -19,16 +19,18 @@ Tags are found in a few different locations, the first time tags are seen will b
 
 While logged into _UConnect_, clicking on the 'My Account' tab in the top navigation bar then displays the current signed in user's profile information. Scrolling down will show the option to edit user profile information. Editable content includes the biography that appears on a user's profile, but also includes tags connected to the user. Here, the user can remove, add, and select tags that better fit them, they must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags that fit their skills or major.
 
-![The account creation screen, with options for first name, last name, bio, and user tags. User tags is highlighted with a red rectangle.](https://github.com/user-attachments/assets/cf04a9ac-3cc9-4dcf-8d41-bacce42e53c1)
+![The account creation screen, with options for first name, last name, bio, and user tags. User tags is highlighted with a red rectangle.](https://github.com/user-attachments/assets/8a475404-dc4c-4c46-879d-1e69d6042e99)
 
 While logged into _UConnect_, clicking on the 'Launch' tab in the top navigation bar then displays the Project Creation page. The page has editable fields of information, such as project title name, project description, project needed Seeker count and project tags. In the project tags sections, Project Launchers who want to publish a project that other users can search for must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags if they relate to the project.
 
-![The post information page. "Select Tags" is highlighted with a red rectangle.](https://github.com/user-attachments/assets/0b86f403-3c9e-40de-adda-887f258e51ff)
+![The post information page. "Select Tags" is highlighted with a red rectangle.](https://github.com/user-attachments/assets/6f345447-d965-4de8-b6a8-d7be05391529)
+
 
 
 While logged into _UConnect_, clicking on the 'Search' tab in the top navigation bar then displays the search page. On the search page, the user can then select tags to be searched on. The user must choose a minimum of 1(one) tag, but they can choose up to 6(six) tags. This is the last area where tags are seen as selectable.
 
-![The search bar saying "Select Search Tags" and allowing for up to 6 tags to be included](https://github.com/user-attachments/assets/a8daa627-1456-4a5c-b34f-91a483c5dfd3)
+![The search bar saying "Select Search Tags" and allowing for up to 6 tags to be included](https://github.com/user-attachments/assets/cc134eae-9908-411b-b9b9-e2fb28a86cf1)
+
 
 ### Tag Viewing <!-- idk about this subtitle lol -->
 
