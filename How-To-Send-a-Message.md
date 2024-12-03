@@ -7,7 +7,7 @@ Messaging is an essential feature for project seekers, as this enables them to r
 When viewing a post, a “Connect!” button will be under the project launcher’s name. The “Connect!” button allows users to send messages to one another. Click this button to begin sending a message to the project launcher.
 
 ## Writing a Message
-The subject line of the message will automatically be filled in: it will be the title of the project the project seeker is messaging the project launcher about. In the body of the message, include a greeting, name, and skills that are related to the project. 
+In the body of the message, include a greeting, name, and skills that are related to the project. 
 
 ## Sending a Message
 When all of the information is in the message, hit “Send”. The message has now been sent to the project launcher!
