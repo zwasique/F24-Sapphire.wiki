@@ -9,10 +9,12 @@ When viewing a post, a “Connect!” button will be under the Project Launcher�
 ## Writing a Message
 In the body of the message, include a greeting, name, and skills that are related to the project. 
 
+<img width="524" alt="Preview of a text box where user says hello, states major, and expresses interest in the project they are messaging about" src="https://github.com/user-attachments/assets/ad35027a-1809-422a-8d43-081163a7e32d">
+
 ## Sending a Message
 When all of the information is in the message, hit “Send”. The message has now been sent to the Project Launcher!
 
-<img width="376" alt="A view of the Send button when viewing a message" src="https://github.com/user-attachments/assets/6fdc15d7-2b71-4f8c-be68-a8988d74ff1e">
+<img width="524" alt="A view of the Send button when viewing a message" src="https://github.com/user-attachments/assets/a9da8d0a-4ab8-4989-8ae0-e71b6ed06a0a">
 
 ## Viewing Sent Messages
 To look at messages sent previously and see if they have received any responses, users can look in their Inbox. On the navigation bar, located at the top of the screen, click the “Inbox” link. This will open the Inbox. 
