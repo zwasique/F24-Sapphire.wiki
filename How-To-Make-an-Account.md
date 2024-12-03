@@ -3,13 +3,14 @@
 
 To create an account on _UConnect_, a page requesting information will be shown.
 
-![The account creation screen, with options for first name, last name, bio, and user tags.](https://github.com/user-attachments/assets/03dd4ff6-26cf-46c0-b2d6-eb10a9871a87)
+![The account creation screen, with options for school email, password, first name, last name, and biography.](https://github.com/user-attachments/assets/32c89aad-cb6c-494b-afd9-3de5a5889574)
 
 
 
 Required information includes a first and last name, an email, a password, and between one and six tags, which are added through a drop-down menu. A biography is optional but recommended. 
 
-![The account creation screen, with all information filled in](https://github.com/user-attachments/assets/2650755d-315e-4bb8-8119-f874534dbd4a)
+![The account creation screen, with all information filled in](https://github.com/user-attachments/assets/f4e23aff-534a-4176-a674-d5c06620f760)
+
 
 
 
