@@ -10,10 +10,11 @@ This is what the launch a post screen looks like, to get here, click the launch 
 
 ## Title
 The first criteria to launch a post is the title. The title is the first thing project seekers will read, so it is crucial for the user to make a title that sums up their project, without boring, or driving project seekers away. Here is where to add the post title.
-![The same post information page as before. This time the "Title" field is filled out and highlighted with a red rectangle. The title is "Project Name Title"](https://github.com/user-attachments/assets/82e6a692-9d90-41dc-bd46-ae26c3e0e750)
+![The same post information page as before. This time the "Title" field is filled out and highlighted with a red rectangle. The title is "Project Name Title"](https://github.com/user-attachments/assets/58060f5b-3e60-4e1a-a08a-72125e1e7861)
 
 ## Tags
-Next the user should add between one and six tags, these tags will determine how and when the post will appear when being searched. Select the applicable tags from the dropdown as shown below
+Next the user should add between one and six tags, these tags will determine how and when the post will appear when being searched. Select the applicable tags from the dropdown as shown below.
+
 ![The same post information page as before. This time the "Select Tags" is highlighted with a red rectangle.](https://github.com/user-attachments/assets/fdb33b21-83d7-4303-80b8-d937ebde98de)
 ![The same post information page as before. The tags box clicked so that all tags are shown and are highlighted with a red rectangle. The tags are None, Art, Math, Science, History, Chemistry, Biology, Calculus, Programming, Research, Writing, and Theater.](https://github.com/user-attachments/assets/4afe5a38-15cf-4fef-ad05-36a96c0f2c10)
 
